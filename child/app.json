@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "拾光子女端",
+    "slug": "sheguang-child-mvp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FAF9F5"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {},
+    "experiments": {
+      "baseUrl": "/child"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
